@@ -1,0 +1,18 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+input{
+  opacity: 1;
+  background: white;
+  color: black;
+  border-radius: 20px;
+  padding: 10px 2px;
+}
+
+input.image{
+ border-radius : 50%;
+}
